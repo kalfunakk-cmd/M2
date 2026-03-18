@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Kufi Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-dubai-navy: #0A1A3A;
+  --color-dubai-gold: #C9A357;
+  --color-dubai-purple: #5B3B8C;
+  --color-dubai-deep: #050B18;
+}
+
+:root {
+  --primary-dark: #0A1A3A;
+  --accent-gold: #C9A357;
+  --accent-purple: #5B3B8C;
+  --success: #2E7D32;
+  --warning: #FBC02D;
+  --danger: #D32F2F;
+  --info: #0288D1;
+  --glass-bg: rgba(10, 26, 58, 0.6);
+  --glass-border: rgba(201, 163, 87, 0.2);
+}
+
+body {
+  background: linear-gradient(145deg, #050B18 0%, #0A1A3A 100%);
+  color: #ffffff;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* AI Grid Background */
+.ai-grid {
+  background-image: 
+    linear-gradient(rgba(201, 163, 87, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 163, 87, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* AI Mesh Background */
+.ai-mesh {
+  background: radial-gradient(circle at 50% 50%, rgba(30, 42, 74, 0.5) 0%, rgba(5, 11, 24, 1) 100%);
+  position: relative;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-dubai-gold);
+  border-radius: 10px;
+}
+
+.glass-panel {
+  background: rgba(10, 26, 58, 0.5);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: 32px;
+  box-shadow: 0 20px 50px -10px rgba(0,0,0,0.7), 0 0 0 1px rgba(201,163,87,0.1) inset;
+}
+
+.glass-card {
+  background: rgba(10, 26, 58, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(201,163,87,0.15);
+  border-radius: 28px;
+  box-shadow: 0 15px 35px -10px black;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(201, 163, 87, 0.4);
+  background: rgba(10, 26, 58, 0.5);
+  transform: translateY(-2px);
+}
+
+.glass-card-gold {
+  background: rgba(201, 163, 87, 0.05);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(201, 163, 87, 0.2);
+  border-radius: 24px;
+}
+
+.cyber-input {
+  background: rgba(5, 11, 24, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.cyber-input:focus {
+  outline: none;
+  border-color: var(--color-dubai-gold);
+  box-shadow: 0 0 15px rgba(201, 163, 87, 0.3);
+}
+
+.nav-pill {
+  background: rgba(10, 26, 58, 0.3);
+  backdrop-filter: blur(10px);
+  border-radius: 60px;
+  border: 1px solid rgba(201, 163, 87, 0.2);
+  padding: 0.4rem;
+}
+
+.micro-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  opacity: 0.6;
+}
+
+.data-value {
+  font-family: var(--font-mono);
+  letter-spacing: -0.05em;
+}
+
+.markdown-body {
+  direction: rtl;
+  line-height: 1.8;
+}
+
+.markdown-body p {
+  margin-bottom: 1rem;
+}
+
+.markdown-body ul {
+  list-style-type: disc;
+  margin-right: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.markdown-body strong {
+  color: var(--color-dubai-gold);
+}
+
+.splash-logo-container {
+  width: 140px;
+  height: 140px;
+  background: rgba(255,255,255,0.05);
+  border: 3px solid var(--accent-gold);
+  border-radius: 40% 60% 30% 70% / 50% 40% 60% 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 0 2px rgba(201,163,87,0.3) inset;
+}
